@@ -1,5 +1,9 @@
 # CDT GDB Debug Adapter Extension
 
+> **Important: This repository has moved.** Starting with version 4.0.0, the CDT GDB Debug Adapter Extension is developed together with the adapter in [eclipse-cdt-cloud/cdt-gdb-adapter](https://github.com/eclipse-cdt-cloud/cdt-gdb-adapter).
+> Please raise issues and pull requests there. This repository is archived and kept as a historical record.
+> The extension continues to be published to the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=eclipse-cdt.cdt-gdb-vscode) and the [Open VSX Registry](https://open-vsx.org/extension/eclipse-cdt/cdt-gdb-vscode) under the same name.
+
 This is an extension for Visual Studio Code and compatible IDEs that supports debugging using GDB and the MI protocol. It is built by the experts that provide the GDB support in the Eclipse C/C++ IDE (CDT).
 
 This extension provides a number of features that integrate into your debug environment. This includes launch types, support for the standard debug views as well as compatibility with the [Eclipse CDT Cloud Memory Inspector](#memory-inspector).
