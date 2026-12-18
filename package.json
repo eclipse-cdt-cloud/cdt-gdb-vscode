@@ -509,6 +509,13 @@
                     "description": "Target port to connect to (defaults to value captured by serverPortRegExp, ignored if parameters is set)",
                     "default": "2331"
                   },
+                  "connectCommands": {
+                    "type": "array",
+                    "description": "GDB commands that replace the automatic target connection command. Commands run in order after preConnectCommands and before initCommands.",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
                   "cwd": {
                     "type": "string",
                     "description": "Specifies the working directory of server (defaults to the working directory of gdb)",
@@ -808,6 +815,13 @@
                     "type": "string",
                     "description": "Target port to connect to (defaults to value captured by serverPortRegExp, ignored if parameters is set)",
                     "default": "2331"
+                  },
+                  "connectCommands": {
+                    "type": "array",
+                    "description": "GDB commands that replace the automatic target connection command. Commands run in order after preConnectCommands and before initCommands.",
+                    "items": {
+                      "type": "string"
+                    }
                   },
                   "uart": {
                     "type": "object",
