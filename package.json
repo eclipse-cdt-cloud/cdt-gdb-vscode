@@ -124,6 +124,13 @@
                 "description": "Path to gdb",
                 "default": "gdb"
               },
+              "gdbArguments": {
+                "type": "array",
+                "description": "Additional command-line arguments passed to GDB at startup. Specify each argument as a separate array element.",
+                "items": {
+                  "type": "string"
+                }
+              },
               "cwd": {
                 "type": "string",
                 "description": "Working directory (cwd) to use when launching gdb. Defaults to the directory of the 'program'"
@@ -217,6 +224,13 @@
                 "type": "string",
                 "description": "Path to gdb",
                 "default": "gdb"
+              },
+              "gdbArguments": {
+                "type": "array",
+                "description": "Additional command-line arguments passed to GDB at startup. Specify each argument as a separate array element.",
+                "items": {
+                  "type": "string"
+                }
               },
               "cwd": {
                 "type": "string",
@@ -345,6 +359,13 @@
                 "type": "string",
                 "description": "Path to gdb",
                 "default": "gdb"
+              },
+              "gdbArguments": {
+                "type": "array",
+                "description": "Additional command-line arguments passed to GDB at startup. Specify each argument as a separate array element.",
+                "items": {
+                  "type": "string"
+                }
               },
               "cwd": {
                 "type": "string",
@@ -487,6 +508,13 @@
                     "type": "string",
                     "description": "Target port to connect to (defaults to value captured by serverPortRegExp, ignored if parameters is set)",
                     "default": "2331"
+                  },
+                  "connectCommands": {
+                    "type": "array",
+                    "description": "GDB commands that replace the automatic target connection command. Commands run in order after preConnectCommands and before initCommands.",
+                    "items": {
+                      "type": "string"
+                    }
                   },
                   "cwd": {
                     "type": "string",
@@ -639,6 +667,13 @@
                 "description": "Path to gdb",
                 "default": "gdb"
               },
+              "gdbArguments": {
+                "type": "array",
+                "description": "Additional command-line arguments passed to GDB at startup. Specify each argument as a separate array element.",
+                "items": {
+                  "type": "string"
+                }
+              },
               "cwd": {
                 "type": "string",
                 "description": "Working directory (cwd) to use when launching gdb. Defaults to the directory of the 'program'"
@@ -780,6 +815,13 @@
                     "type": "string",
                     "description": "Target port to connect to (defaults to value captured by serverPortRegExp, ignored if parameters is set)",
                     "default": "2331"
+                  },
+                  "connectCommands": {
+                    "type": "array",
+                    "description": "GDB commands that replace the automatic target connection command. Commands run in order after preConnectCommands and before initCommands.",
+                    "items": {
+                      "type": "string"
+                    }
                   },
                   "uart": {
                     "type": "object",
