@@ -1,5 +1,9 @@
 # Change Log
 
+## Unreleased
+
+- Fixes [`#277`](https://github.com/eclipse-cdt-cloud/cdt-gdb-vscode/issues/277): Assembly language association uses bare extensions (asm, s, S)
+
 ## 3.0.0
 
 - Fixes [`#253`](https://github.com/eclipse-cdt-cloud/cdt-gdb-vscode/pull/253): With the archiving of cdt-amalgamator, removes CDT Amalgamator integration.
