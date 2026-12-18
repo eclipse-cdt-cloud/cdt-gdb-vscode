@@ -34,9 +34,8 @@
       {
         "id": "cdt-gdb-asm",
         "extensions": [
-          "asm",
-          "s",
-          "S"
+          ".asm",
+          ".s"
         ]
       }
     ],
